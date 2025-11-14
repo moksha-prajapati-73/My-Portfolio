@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Moksha Prajapati</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">At<span>las</span></h2>
+    <nav class="nav">
+      <a href="#" class="active" data-section="home"><i>🏠</i> Home</a>
+      <a href="#" data-section="about"><i>👤</i> About</a>
+      <a href="#" data-section="services"><i>🧰</i> Services</a>
+      <a href="#" data-section="portfolio"><i>💼</i> Portfolio</a>
+      <a href="#" data-section="contact"><i>💬</i> Contact</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Home Section -->
+    <section class="section section-active" id="home">
+      <div class="intro">
+        <h3>Hello, my name is <span class="name">Moksha Prajapati</span></h3>
+        <h1>I’m a <span id="typing"></span></h1>
+        <p>I’m a web designer with extensive experience for over 10 years.
+          My expertise is to create and design websites, graphics, and much more.</p>
+        <button class="btn">More About Me</button>
+      </div>
+      <div class="profile">
+        <img src="https://via.placeholder.com/300x400.png?text=Your+Photo" alt="Profile">
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-hidden" id="about">
+      <div class="about-container">
+        <h2>About Me</h2>
+        <p>
+          Hello! I’m <span class="name">Moksha Prajapati</span>, a passionate web designer and frontend developer
+          with over 10 years of experience. I love creating user-friendly websites and engaging web experiences.
+        </p>
+        <h3>Skills Overview</h3>
+        <p>
+          I specialize in building responsive and visually appealing websites using HTML, CSS, JavaScript, and modern frontend frameworks.
+        </p>
+        <h3>Career</h3>
+        <p>
+          Over the years, I’ve worked with clients from various industries, building websites that are visually appealing, functional, and fast.
+        </p>
+        <div class="about-footer">
+          <a href="YourCV.pdf" download class="btn">Download CV</a>
+          <p>📞 +91-XXXXXXXXXX | ✉️ moksha@example.com</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Placeholder Sections -->
+    <section class="section section-hidden" id="services">
+      <h2>Services</h2>
+      <p>Services content coming soon...</p>
+    </section>
+    <section class="section section-hidden" id="portfolio">
+      <h2>Portfolio</h2>
+      <p>Portfolio content coming soon...</p>
+    </section>
+    <section class="section section-hidden" id="contact">
+      <h2>Contact</h2>
+      <p>Contact content coming soon...</p>
+    </section>
+  </main>
+
+  <!-- THEME CONTROLS (fixed, always visible) -->
+  <div class="theme-controls">
+    <button id="modeBtn">🌙</button>
+    <button id="settingsBtn">⚙️</button>
+    <div class="theme-menu" id="themeMenu">
+      <p>Theme Colors</p>
+      <div class="colors">
+        <span class="color" data-color="#ff4757" style="background:#ff4757"></span>
+        <span class="color" data-color="#ffa502" style="background:#ffa502"></span>
+        <span class="color" data-color="#1e90ff" style="background:#1e90ff"></span>
+        <span class="color" data-color="#2ed573" style="background:#2ed573"></span>
+        <span class="color" data-color="#e84393" style="background:#e84393"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
